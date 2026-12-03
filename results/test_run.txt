@@ -1,0 +1,15 @@
+test_all_small_downsets (test_package.PackageTests.test_all_small_downsets) ... ok
+test_exact_symbolic_identities (test_package.PackageTests.test_exact_symbolic_identities) ... ok
+test_extremizing_projectors_in_3_by_3 (test_package.PackageTests.test_extremizing_projectors_in_3_by_3) ... ok
+test_hildebrand_qubit_criterion (test_package.PackageTests.test_hildebrand_qubit_criterion) ... ok
+test_hildebrand_two_qutrit_values (test_package.PackageTests.test_hildebrand_two_qutrit_values) ... ok
+test_integer_cubic_brackets (test_package.PackageTests.test_integer_cubic_brackets) ... ok
+test_partial_transpose_spectrum (test_package.PackageTests.test_partial_transpose_spectrum) ... ok
+test_random_mixed_density_spectra_against_hildebrand (test_package.PackageTests.test_random_mixed_density_spectra_against_hildebrand) ... ok
+test_ties_and_zero_schmidt_coefficients_have_downset_representatives (test_package.PackageTests.test_ties_and_zero_schmidt_coefficients_have_downset_representatives) ... ok
+test_two_qutrit_head_sums_match_published_extremizers (test_package.PackageTests.test_two_qutrit_head_sums_match_published_extremizers) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.955s
+
+OK

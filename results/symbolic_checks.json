@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "F_left_identity_modulo_candidate_cubic": true,
+    "F_t0_identity_modulo_candidate_cubic": true,
+    "implicit_derivative_formula": true,
+    "original_cubic_equals_delta_cubic": true,
+    "published_qutrit_head_formulas_rows_1_to_4_and_6_to_8": true,
+    "qutrit_row5_cubic_root_relation": true,
+    "t0_comparison_identity_modulo_x_equation": true
+  },
+  "engine": "SymPy 1.14.0",
+  "status": "PASS"
+}

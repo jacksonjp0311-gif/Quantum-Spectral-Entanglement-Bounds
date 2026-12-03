@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="620" viewBox="0 0 1800 620">
+<rect width="1800" height="620" fill="#0a1627"/>
+<text x="84" y="105" fill="#f2f7ff" font-family="Arial" font-size="46">SHARP SPECTRAL BOUNDS</text>
+<text x="87" y="150" fill="#a7bed8" font-family="Arial" font-size="24">Weighted-loop extremizer: complete core plus one fringe vertex</text>
+<line x1="500.0" y1="550.0" x2="348.4" y2="462.5" stroke="#416490" stroke-width="4"/>
+<line x1="500.0" y1="550.0" x2="348.4" y2="287.5" stroke="#416490" stroke-width="4"/>
+<line x1="500.0" y1="550.0" x2="500.0" y2="200.0" stroke="#416490" stroke-width="4"/>
+<line x1="500.0" y1="550.0" x2="651.6" y2="287.5" stroke="#416490" stroke-width="4"/>
+<line x1="500.0" y1="550.0" x2="651.6" y2="462.5" stroke="#416490" stroke-width="4"/>
+<line x1="348.4" y1="462.5" x2="348.4" y2="287.5" stroke="#416490" stroke-width="4"/>
+<line x1="348.4" y1="462.5" x2="500.0" y2="200.0" stroke="#416490" stroke-width="4"/>
+<line x1="348.4" y1="462.5" x2="651.6" y2="287.5" stroke="#416490" stroke-width="4"/>
+<line x1="348.4" y1="462.5" x2="651.6" y2="462.5" stroke="#416490" stroke-width="4"/>
+<line x1="348.4" y1="287.5" x2="500.0" y2="200.0" stroke="#416490" stroke-width="4"/>
+<line x1="348.4" y1="287.5" x2="651.6" y2="287.5" stroke="#416490" stroke-width="4"/>
+<line x1="348.4" y1="287.5" x2="651.6" y2="462.5" stroke="#416490" stroke-width="4"/>
+<line x1="500.0" y1="200.0" x2="651.6" y2="287.5" stroke="#416490" stroke-width="4"/>
+<line x1="500.0" y1="200.0" x2="651.6" y2="462.5" stroke="#416490" stroke-width="4"/>
+<line x1="651.6" y1="287.5" x2="651.6" y2="462.5" stroke="#416490" stroke-width="4"/>
+<line x1="500.0" y1="550.0" x2="900" y2="375" stroke="#32cfdb" stroke-width="5"/>
+<line x1="348.4" y1="462.5" x2="900" y2="375" stroke="#32cfdb" stroke-width="5"/>
+<line x1="651.6" y1="462.5" x2="900" y2="375" stroke="#32cfdb" stroke-width="5"/>
+<circle cx="500.0" cy="550.0" r="24" fill="#4271b1" stroke="#9dc6ff" stroke-width="3"/>
+<circle cx="500.0" cy="550.0" r="39" fill="none" stroke="#ffbf69" stroke-width="4" stroke-dasharray="55 190"/>
+<circle cx="348.4" cy="462.5" r="24" fill="#4271b1" stroke="#9dc6ff" stroke-width="3"/>
+<circle cx="348.4" cy="462.5" r="39" fill="none" stroke="#ffbf69" stroke-width="4" stroke-dasharray="55 190"/>
+<circle cx="348.4" cy="287.5" r="24" fill="#4271b1" stroke="#9dc6ff" stroke-width="3"/>
+<circle cx="348.4" cy="287.5" r="39" fill="none" stroke="#ffbf69" stroke-width="4" stroke-dasharray="55 190"/>
+<circle cx="500.0" cy="200.0" r="24" fill="#4271b1" stroke="#9dc6ff" stroke-width="3"/>
+<circle cx="500.0" cy="200.0" r="39" fill="none" stroke="#ffbf69" stroke-width="4" stroke-dasharray="55 190"/>
+<circle cx="651.6" cy="287.5" r="24" fill="#4271b1" stroke="#9dc6ff" stroke-width="3"/>
+<circle cx="651.6" cy="287.5" r="39" fill="none" stroke="#ffbf69" stroke-width="4" stroke-dasharray="55 190"/>
+<circle cx="651.6" cy="462.5" r="24" fill="#4271b1" stroke="#9dc6ff" stroke-width="3"/>
+<circle cx="651.6" cy="462.5" r="39" fill="none" stroke="#ffbf69" stroke-width="4" stroke-dasharray="55 190"/>
+<circle cx="900" cy="375" r="27" fill="#2bb3c4" stroke="#9bf7f5" stroke-width="3"/>
+<text x="1030" y="300" fill="#9dc6ff" font-family="Arial" font-size="26">CORE</text>
+<text x="1030" y="337" fill="#dde6f2" font-family="Arial" font-size="21">complete graph on r vertices</text>
+<text x="1030" y="390" fill="#69e8e7" font-family="Arial" font-size="26">FRINGE</text>
+<text x="1030" y="427" fill="#dde6f2" font-family="Arial" font-size="21">one vertex joined to t core vertices</text>
+<text x="1030" y="487" fill="#ffcc80" font-family="Arial" font-size="21">orange halo: diagonal weight 2</text>
+<text x="1030" y="526" fill="#69e8e7" font-family="Arial" font-size="21">cyan edge: selected product x_i x_j</text>
+</svg>
