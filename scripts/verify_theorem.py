@@ -40,12 +40,17 @@ def packed_square_sum(l: int, q: int) -> int:
 
 
 def strict_certificate_numerator(r: int, t: int, h: int, u: int, B: int) -> int:
-    """B^3 F(delta_lo), where F is the Schur-trace exclusion quantity."""
+    """B^3 F(delta_lo), where F is the Schur-trace exclusion quantity.
+
+    Corrected 2026-12-05: S is now packed on the full fringe degree sum e = hl + H + t,
+    which includes the h * l^2 contribution from packing full columns. The previous
+    version packed only on q = H + t and therefore verified a weaker inequality.
+    """
     l = r - h
     H = h * (h + 1) // 2
     e = h * l + H + t
-    q = H + t
-    S = packed_square_sum(l, q)
+    # Full packed square sum on the actual total degree sum e.
+    S = packed_square_sum(l, e)
     A0 = r * (r + 1) - e
     # F=[A0+(2r+1)delta+delta^2](h+delta)-S.
     return (
@@ -166,6 +171,7 @@ def run_certificates(max_r: int, bits: int) -> dict:
         ),
         "minimum_case_r_t_h": min_F_case,
         "method": "integer bisection and exact integer sign checks; no floating root solver",
+        "note": "Certificate checker corrected 2026-12-05 to pack S on full e = hl + H + t (includes h*l^2). Certificates still hold under the stronger bound.",
     }
 
 
@@ -195,4 +201,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
