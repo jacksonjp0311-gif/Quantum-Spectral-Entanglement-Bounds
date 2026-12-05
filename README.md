@@ -99,3 +99,7 @@ See literature.md for full records and URLs. Core sources are Hildebrand (2007),
 ---
 
 Prepared locally for independent review. No remote repository or public release was created.
+
+## Root-free screening supplement (December 5, 2026)
+
+[Exact rational APPT graph-witness screening](ROOT_FREE_SCREENING.md) checks every head-sum coordinate without solving a cubic numerically. Rejection certifies non-APPT; non-rejection is inconclusive. The guarantee uses valid graph witnesses and does not depend on unreviewed extremality. Run `python tools/root_free_appt.py --self-test` (40,796 sampled root comparisons passed). No measured speedup or complete APPT classification is claimed.
