@@ -46,8 +46,12 @@ The present optimization can be stated as a fixed-edge maximum spectral radius p
 | Friedland, *The maximal eigenvalue of 0-1 matrices with prescribed number of ones* | LAA 69 (1985), 33-69 | Fixed-one matrix spectral extremal results; related but not the same diagonal-weight model |
 | Cheng & Weng, *A matrix realization of spectral bounds* | JCTB (2025), DOI below | General 0-1 matrix fixed-one extremum; candidate matrices have diagonal weight 2 |
 | Ahiable, Kothakonda & Winter, *The geometry of absolute separability...* | arXiv:2608.03390v2, updated 18 Sep 2026 | General APPT / absolute-separability spectral geometry and convex polytope results; not the same objective |
-| Tran, *Purity maxima...* | arXiv:2611.01492v1, submitted 1 Nov 2026 | Recent exact APPT purity and head-tail inequalities in specified dimension regimes; nearby APPT context, distinct objective |
+| Tran, *Purity maxima...* | arXiv:2611.01492v1, submitted 1 Nov 2026 | Exact APPT purity maxima for large n (Theorem A) and explicit three-eigenvalue APPT boundary spectra that disprove the Ahiable-Kothakonda-Winter maximum-purity conjecture for m >= 10, n in {4m-2, 4m} (Theorem B); directly relevant APPT context. This package's exact APPT threshold covers two-level spectra only and cannot see those counterexamples; see whitepaper Section 9 |
 | Abellanet-Vidal et al., *Bounding the entanglement...* | Quantum 10, 2260 (published 6 Nov 2026), arXiv:2604.02420v4 | Spectral bounds on entanglement activatable by global unitaries; related spectrum-entanglement framing, different theorem |
+
+### Tran: AKW maximum-purity conjecture disproved
+
+Tran (arXiv:2611.01492v1) proves the exact APPT purity maximum for n >= m >= 3 in large-n ranges (Theorem A) and, using an exact criterion for full-rank spectra with three distinct eigenvalues, constructs APPT boundary spectra for every m >= 10 at n = 4m-2 and n = 4m whose purity exceeds the inner-polytope maximum, disproving both cases of the Ahiable-Kothakonda-Winter conjecture (Theorem B). The objective differs from this package's Ky Fan head sums, but the results bear on its APPT corollaries. The exact threshold here is stated for two-level spectra only, which cannot contain Tran's three-eigenvalue counterexamples, and the head-sum envelope is only a necessary condition. The whitepaper discusses this in Section 9. No comparison between the head-sum envelope and Tran's head-tail inequalities is claimed.
 
 ## Version and review status
 

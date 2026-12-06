@@ -98,7 +98,7 @@ See literature.md for full records and URLs. Core sources are Hildebrand (2007),
 
 ---
 
-Prepared locally for independent review. No remote repository or public release was created.
+Prepared for independent review and published as a public research preprint at https://github.com/jacksonjp0311-gif/Quantum-Spectral-Entanglement-Bounds. The historical local-release audit above predates that publication.
 
 ## Root-free screening supplement (December 5, 2026)
 

@@ -9,7 +9,7 @@
 
 For a bipartite pure state, the partial-transpose spectrum is determined by its Schmidt coefficients: the positive values are the squares and pairwise products, while the negative values are the negatives of the pairwise products. We determine the maximum sum M_k of the k largest partial-transpose eigenvalues in every bipartite dimension. For the positive-spectrum range, a variational reduction yields a graph with loop-weight-2 diagonal entries and unit off-diagonal entries. We prove that the extremizer is a complete core plus one fringe vertex, and derive its value from a cubic equation. The middle range is constant, and the remaining range reduces exactly to the known loopless Ky Fan negativity extremum of Rowlinson, as presented for partial-transpose negativity by Jiang, Qiu, and Yu.
 
-The result gives an exact threshold for absolute positivity under partial transpose (APPT) for a two-level spectrum. Convexity and permutation symmetry then give a sharp upper envelope for each APPT Ky Fan head sum. The two-qutrit special cases are already known from Song and Chen's 2025 *Physical Review A* paper and are reproduced here as checks, not claimed as new. The weighted-loop theorem is the proposed arbitrary-dimensional contribution. Priority beyond the searched sources remains subject to independent literature review.
+The result gives an exact threshold for absolute positivity under partial transpose (APPT) for two-level spectra only; it is not an APPT boundary for general spectra. Convexity and permutation symmetry then give a sharp upper envelope for each APPT Ky Fan head sum, which is a necessary condition, not a membership test. The two-qutrit special cases are already known from Song and Chen's 2025 *Physical Review A* paper and are reproduced here as checks, not claimed as new. The weighted-loop theorem is the proposed arbitrary-dimensional contribution. Priority beyond the searched sources remains subject to independent literature review.
 
 ### 1. Definitions and theorem
 
@@ -104,9 +104,12 @@ This section proves the weighted-loop extremal claim. No core can have l>r, beca
     H = h(h+1)/2,   e = k-T_l = h l + H + t,
     q = H+t,        c0 = h+H.
 
-If its fringe degrees are d_j, define S = sum_j d_j^2. Among nonnegative integer degrees at most l with sum q, convexity gives the packed bound
+If its fringe degrees are d_j, define S = sum_j d_j^2. The fringe degrees sum to the full edge count outside the core, e = hl + H + t, not to q. Among nonnegative integer degrees at most l with sum e, convexity gives the packed bound
 
-    S <= l^2 floor(q/l) + (q mod l)^2.
+    S <= l^2 floor(e/l) + (e mod l)^2
+       = h l^2 + l^2 floor(q/l) + (q mod l)^2,
+
+where the second form uses e = hl + q. The case analysis below uses this bound.
 
 Suppose the competing graph has spectral radius lambda >= s, with s=r+1+delta. Since s>l+1, the core Schur complement is positive definite. If y is the core part of a Perron vector, then
 
@@ -210,6 +213,8 @@ Indeed, B0+a-1-2c0 = h(a^2-1)+a-1 >= 0, while
 
 Thus delta>x, and F(t0)>0. This proves (1) for every smaller core.
 
+The finite integer certificates in `scripts/verify_theorem.py` evaluate F at a rational lower bracket for delta, with S packed on the full sum e = hl + H + t as above. For r <= 250 they check all 5,208,250 smaller-core cases (1 <= t <= r, 1 <= h < r) and find every certified lower bound positive. The smallest certified rational lower bound is approximately 0.023718376793, at (r,t,h) = (250,248,1); its exact rational value is recorded in `results/strict_certificates.json`. An earlier version of the checker packed S on q = H + t only, which certifies a weaker inequality; its reported minimum is superseded. These finite checks support, but do not replace, the analytic argument above.
+
 For l=r, we have e=t and S<=t^2, with equality only when all t edges lie in one fringe column. The candidate cubic gives
 
     (s(s-1)-t)(s-r-1)=t^2.
@@ -258,6 +263,8 @@ The maximum is attained by choosing Q onto the k largest eigenvectors of the par
 
 All rank-k Q are global-unitary conjugates of one another for this two-level spectrum. Therefore rho is APPT if and only if beta<=1/M_k. This is a PPT statement after every global unitary, not a separability statement.
 
+**Claim label: Exact, two-level spectra only.** The equivalence APPT <=> beta<=1/M_k is an exact boundary for spectra with at most two distinct eigenvalues, in every dimension m x n. It is not an APPT boundary for spectra with three or more distinct eigenvalues. For such spectra, Section 7 gives only necessary one-coordinate conditions; see also Section 9.
+
 ### 7. Sharp APPT head-sum envelope
 
 Let rho be any APPT state with ordered eigenvalues lambda_1>=...>=lambda_D>=0. Fix j and put k=D-j. Let A=sum_(i=1)^j lambda_i. Average the spectrum over permutations within the first j positions and within the last k positions. APPT is convex and invariant under global unitary conjugation, so the averaged two-level spectrum remains APPT and has the same head sum A. It has the form from Section 6 with
@@ -294,7 +301,11 @@ Here s_4 is the unique root in (3,4) of s(s-1)(s-3)=s-2, and x is the real root 
 
 ### 9. Interpretation, limitations, and open checks
 
-The theorem concerns an extremal spectral sum, not a computational protocol. It does not imply a speedup for a quantum algorithm. The APPT corollaries do not settle absolute separability; in dimensions above the low-dimensional equivalence cases, PPT and separability differ. The head-sum bound is necessary and sharp in each coordinate but is not a full APPT membership characterization.
+The theorem concerns an extremal spectral sum, not a computational protocol. It does not imply a speedup for a quantum algorithm. The exact APPT threshold of Section 6 is stated for two-level spectra only. The APPT corollaries do not settle absolute separability; in dimensions above the low-dimensional equivalence cases, PPT and separability differ. The head-sum bound is necessary and sharp in each coordinate but is not a full APPT membership characterization.
+
+**Relation to Tran's disproof of the AKW conjecture.** Ahiable, Kothakonda, and Winter [5] conjectured that the maximum purity of APPT spectra equals the maximum over their linear inner polytope. Tran [6] addresses this conjecture in two ways. Theorem A of [6] proves that the conjectured central value is the exact APPT purity maximum for m x n systems with n >= m >= 3 and n >= 2m^2-4 (m even) or n >= 2m^2-m-4 (m odd), with a unique maximizing ordered spectrum. The proof uses an outer polytope defined by two head-tail inequalities. Theorem B of [6] gives, for every m >= 10 and n in {4m-2, 4m}, an explicit full-rank APPT boundary spectrum whose purity strictly exceeds the inner-polytope maximum, so the conjecture fails in both of its branches. Those counterexample spectra have three distinct eigenvalues.
+
+The present paper does not address purity maxima. The two-level slice of Section 6 contains no spectrum with three distinct eigenvalues, so its exact threshold cannot see Tran's counterexamples and neither confirms nor contradicts Theorem B. The head-sum envelope (3) is a necessary condition, valid for every APPT spectrum, including Tran's boundary spectra. It cannot detect or locate those spectra, because it is not a membership test. We have not compared (3) with Tran's head-tail family, and we make no claim about which constraint is stronger. Spectra with three or more distinct eigenvalues remain outside the exact part of this paper's APPT results.
 
 The loopless tail formula and the two-qutrit head-sum cases are known. The arbitrary-dimensional loop-weight-2 core/fringe theorem is the proposed contribution. The graph problem is the fixed-edge extremum for simple pseudographs with at most one loop per vertex, where each loop contributes 2 to the adjacency diagonal. The literature includes fixed-degree pseudograph extremizers, bounds for looped graphs, and fixed-one 0-1 matrix results, but the focused review found no exact statement for this constraint class. A final priority determination requires a broader expert search. No Lean proof is supplied; machine verification is not claimed.
 

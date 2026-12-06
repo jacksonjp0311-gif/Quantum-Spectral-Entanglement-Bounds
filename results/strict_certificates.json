@@ -417,12 +417,13 @@
     "max_r": 250,
     "method": "integer bisection and exact integer sign checks; no floating root solver",
     "minimum_case_r_t_h": [
-      2,
-      1,
+      250,
+      248,
       1
     ],
-    "minimum_rational_F_lower_bound": "4486358406843853691211562849044669452186450423150941768095737958798052288/1766847064778384329583297500742918515827483896875618958121606201292619776",
-    "minimum_rational_F_lower_bound_decimal": 2.539188872810889,
+    "minimum_rational_F_lower_bound": "41906744418835154926786851547744646482301204359849798434881874183109568/1766847064778384329583297500742918515827483896875618958121606201292619776",
+    "minimum_rational_F_lower_bound_decimal": 0.023718376793461476,
+    "note": "Certificate checker corrected 2026-12-05 to pack S on full e = hl + H + t (includes h*l^2). Certificates still hold under the stronger bound.",
     "root_brackets_checked": 31375,
     "strict_smaller_core_checks": 5208250,
     "t0_operator_norm_checks": 31125
